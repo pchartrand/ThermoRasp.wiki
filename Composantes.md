@@ -7,7 +7,7 @@ Fournit le serveur http et l'interface GPIO. Requiert une alimentation USB et un
 
 ### ARPI600
 ![ARPI600](Photos/arpi600_l_1_5.jpg)
-Interface GPIO compatible avec boucliers Arduino, horloge, uart et Xbee. Fournit la conversion analogique à numérique requise pour la mesure de la température. La prochaine fois, j'utiliserais un autre circuit plus simple, mais j'avais déjà celui-là.
+Interface GPIO compatible avec boucliers Arduino, horloge, uart et Xbee. Fournit la conversion analogique à numérique requise pour la mesure de la température. La prochaine fois, j'utiliserais un autre circuit plus simple, mais j'avais déjà celui-là. Plus de détails chez [waveshare](https://www.waveshare.com/wiki/ARPI600)
 
 ### SSR NC-430B
 ![Relais à état solide](Photos/ssrnc430b.jpeg)
