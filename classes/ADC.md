@@ -33,3 +33,4 @@ Elle est responsable de demander au circuit intégré [TLC1543](https://www.ti.c
 ```
 ### Note
 Attention, il faut souder un fil entre la patte 15 (CS) du TLC1543 et la sortie 19 GPIO pour avoir des valeurs fiables.
+![modif](Photos/TLC1453_modif.jpg)
