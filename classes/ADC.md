@@ -6,6 +6,11 @@ Elle est responsable de communiquer avec le circuit intégré [TLC1543](https://
 ```class TLC(object):
 
     def __init__(self, channel):
+        GPIO.setup(self.CLOCK, GPIO.OUT)
+        GPIO.setup(self.ADDRESS, GPIO.OUT)
+        GPIO.setup(self.CS, GPIO.OUT)
+        GPIO.setup(self.DATA_OUT, GPIO.IN, GPIO.PUD_UP)
+        GPIO.output(self.CS, GPIO.HIGH)
 
     def read(self):
         GPIO.output(self.CS, GPIO.LOW)
