@@ -1,6 +1,6 @@
 ## La classe d'horaire
 
-Elle représente les températures cibles sous forme de calendrier d'une semaine. Elle fait elle-même usage de la classe d'événement, qui représente un changement de température à un moment déterminé. `read_schedule` et `default_schedule` sont de fonctions qui servent à lire un horaire provenant d'un fichier, et à fournir un horaire par défaut.
+Elle représente les températures cibles sous forme de calendrier d'une semaine. Elle fait elle-même usage de la classe d'événement, qui représente un changement de température à un moment déterminé. `read_schedule` et `default_schedule` sont de fonctions qui servent à lire un horaire provenant d'un fichier, comme [celui-ci](schedule.yml), et à fournir un horaire par défaut.
 
 ```
 class Schedule(object):
@@ -21,15 +21,7 @@ class Schedule(object):
 
     def monday(self):
 
-    def tuesday(self):
-
-    def wednesday(self):
-
-    def thursday(self):
-
-    def friday(self):
-
-    def saturday(self):
+    ...
 
     def sunday(self):
 
