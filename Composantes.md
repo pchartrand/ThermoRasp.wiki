@@ -1,0 +1,1 @@
+![Composantes a souder](Photos/ntc.jpg)
