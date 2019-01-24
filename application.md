@@ -23,4 +23,5 @@ Les autres URL sont pour l'interface REST et retournent du JSON, par exemple pou
 }
 ```
 Notez que `/target` accepte un **PUT**, et que `/heating` accepte un **POST**.
+C'est ainsi que l'on peut changer la température cible, et qu'on peut dire au thermostat de démarrer ou d'arrêter le chauffage si nécessaire.
  
