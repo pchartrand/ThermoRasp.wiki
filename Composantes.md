@@ -2,7 +2,7 @@
 
 ### Raspberrypi
 ![Raspberrypi](Photos/raspberrypi3b.jpg)
-Serveur linux miniature.
+Un serveur linux miniature.
 
 Fournit le serveur http et l'interface [GPIO](https://fr.wikipedia.org/wiki/General_Purpose_Input/Output). Requiert une alimentation USB et une connection ethernet. (un clavier, une souris et un moniteur sont requis pour la configuration initiale, mais pas pour l'opération).
 
