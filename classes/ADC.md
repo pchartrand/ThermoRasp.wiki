@@ -1,6 +1,6 @@
 # La classe de conversion analogique à digitale.
 
-Elle est responsable de demander au circuit intégré [TLC1543](https://www.ti.com/lit/ds/symlink/tlc1543.pdf) présent surle le ARPI600 et de mesurer la tension aux bornes de notre NTC, ce qui nous permettra de connaître la température actuelle. C'est le code le plus complexe du projet, mais seul le constructeur (à qui on doit indiquer quel canal GPIO utiliser) et la fonction `read` (pour demander la valeur) sont appelés.
+Elle est responsable de demander au circuit intégré [TLC1543](https://www.ti.com/lit/ds/symlink/tlc1543.pdf) présent surle le ARPI600 et de mesurer la tension aux bornes de notre NTC, ce qui nous permettra de connaître la température actuelle. C'est le code le plus complexe du projet, mais seul le constructeur (à qui on doit indiquer quel canal GPIO utiliser) et la fonction `read` (pour demander la valeur) sont appelés. Attention, il faut souder un fil entre la patte 15 (CS) du TLC1543 et la sortie 19 GPIO pour avoir des valeurs fiables.
 
 
 ```class TLC(object):
