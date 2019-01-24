@@ -1,4 +1,4 @@
-## La classe de thermostat.
+## La classe de thermostat
 
 Accepte une température cible à la création, ainsi qu'une valeur d'[hystérésis](https://fr.wikipedia.org/wiki/Hyst%C3%A9r%C3%A9sis), soit de sensibilité au changement de température.
 
