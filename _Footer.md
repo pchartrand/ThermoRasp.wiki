@@ -1,3 +1,3 @@
-[Accueil](Home.md)
-[Composantes](Composantes.md)
-[Diagramme Bloc](Diagramme-bloc.md)
+[Accueil](Home)
+[Composantes](Composantes)
+[Diagramme Bloc](Diagramme-bloc)
