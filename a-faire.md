@@ -6,7 +6,7 @@
 
 - Une interface pour modifier l'horaire.
 
-- un hébergement sur un `cloud`.
+- un _proxy_ sur un _cloud_.
 
 - une application mobile ou une interface web.
 
