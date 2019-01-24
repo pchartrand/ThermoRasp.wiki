@@ -13,7 +13,14 @@ L'application flask instancie notre contrôleur et associe des routes à ses mé
 ```
 
 L'url par défaut est une page [html](index-page.png) qui présente la situation présente ainsi que l'horaire de la semaine. 
-Les autres URL sont pour l'interface REST et retournent du JSON.
+Les autres URL sont pour l'interface REST et retournent du JSON, par exemple pour `/status`
 
+```
+{
+"target": "15.0",
+"temperature": "18.0",
+"heating": false
+}
+```
 Notez que `target` accepte un _PUT_, et que `heating` accepte un _POST_.
  
