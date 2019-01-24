@@ -16,6 +16,6 @@ Permet de contrôler la fournaise. Ce modèle de relais ne requiert que trois vo
 ### Autres composantes
 ![Composantes a souder](Photos/ntc.jpg)
 Le petit machin bleu est une [résistance à coefficient de température négatif](https://fr.wikipedia.org/wiki/Thermistance#CTN). Sert de thermomètre.
-Utilisé avec une résistance dans un circuit de diviseur de potentiel. 
+Utilisé avec une résistance dans un circuit de diviseur de tension](https://fr.wikipedia.org/wiki/Diviseur_de_tension). 
 
 Résistance de protection pour le relais. Limite le courant de sortie du raspberrypi.
