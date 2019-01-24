@@ -1,2 +1,2 @@
 # Diagramme bloc
-![Components.png]
+![Components Diagram](Components.png)
