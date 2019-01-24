@@ -22,5 +22,5 @@ Les autres URL sont pour l'interface REST et retournent du JSON, par exemple pou
 "heating": false
 }
 ```
-Notez que `/target` accepte un *PUT*, et que `/heating` accepte un *POST*.
+Notez que `/target` accepte un **PUT**, et que `/heating` accepte un **POST**.
  
