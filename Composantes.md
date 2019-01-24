@@ -1,13 +1,19 @@
+## Composantes
+
+### Raspberrypi
 ![Raspberrypi](Photos/raspberrypi3b.jpg)
 Serveur linux miniature.
 Fournit le serveur http et l'interface GPIO.
 
+### ARPI600
 ![ARPI600](Photos/arpi600_l_1_5.jpg)
-Interface GPIO. Fournit connectivité supplémentaire et conversion analogique à numérique requise pour la mesure de la température.
+Interface GPIO. Fournit connectivité supplémentaire et conversion analogique à numérique requise pour la mesure de la température. La prochaine fois, j'utiliserais un autre circuit plus simple, mais j'avais déjà celui-là.
 
+### SSR NC-430B
 ![Relais à état solide](Photos/ssrnc430b.jpeg)
 Permet de contrôler la fournaise. Ce modèle de relais ne requiert que trois volts pour s'activer, ce qui est utile dans notre cas car le GPIO ne fournit que 3.3v.
 
+### Autres composantes
 ![Composantes a souder](Photos/ntc.jpg)
 Résistance à coefficient de température négatif. Sert de thermomètre.
 Utilisé avec une résistance dans un circuit de diviseur de potentiel. 
