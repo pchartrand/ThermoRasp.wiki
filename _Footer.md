@@ -1,3 +1,10 @@
 [Accueil](Home)
+
 [Composantes](Composantes)
 [Diagramme Bloc](Diagramme-bloc)
+[Thermostat](classes/thermostat)
+[Relais](classes/relais)
+[Convertisseur](classes/ADC)
+[Horaire](classes/horaire)
+[Conversion](ntc)
+[Contrôleur](classes/controleur)
