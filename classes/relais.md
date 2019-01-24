@@ -1,6 +1,6 @@
 # La classe de relais
 
-Sa responsabilité est d'ouvrir ou de fermer le relais. Elle utilise la librairie `gpiozero`.
+Sa responsabilité est d'ouvrir ou de fermer le relais. Elle utilise la librairie `gpiozero`
 
 
 ```
