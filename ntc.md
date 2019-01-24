@@ -12,6 +12,7 @@ def convert_to_temperature(value):
     volts = (value / 1023.0) * REFERENCE_VOLTS;
     return A*volts**3 + B*volts**2 + C*volts + D
 ```
+Les coefficients utilisés dépendent du type de NTC et ont été calculés suite à des mesures répétées de température.
 
 Plus de détails [ici](https://github.com/pchartrand/temperature-monitor/blob/master/Samples/ntc_measurements_and_polynomial_regression.png
 )
