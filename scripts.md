@@ -1,3 +1,5 @@
+## Scripts
+
 Cinq scripts sont fournis pour le contrôle de l'application.
 
 `startup.sh` démarre l'application.
