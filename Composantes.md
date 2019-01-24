@@ -4,11 +4,11 @@
 ![Raspberrypi](Photos/raspberrypi3b.jpg)
 Serveur linux miniature.
 
-Fournit le serveur http et l'interface [GPIO](https://fr.wikipedia.org/wiki/General_Purpose_Input/Output). Requiert une alimentation USB et une connection ethernet.
+Fournit le serveur http et l'interface [GPIO](https://fr.wikipedia.org/wiki/General_Purpose_Input/Output). Requiert une alimentation USB et une connection ethernet. (un clavier, une souris et un moniteur sont requis pour la configuration initiale, mais pas pour l'opération).
 
 ### ARPI600
 ![ARPI600](Photos/arpi600_l_1_5.jpg)
-Interface GPIO compatible avec boucliers Arduino, horloge, uart et Xbee. Fournit la conversion analogique à numérique requise pour la mesure de la température. 
+Interface GPIO compatible avec boucliers Arduino, fournissant horloge, UART, interface XBee et ICSP. Fournit également la conversion analogique à numérique requise pour la mesure de la température. 
 La prochaine fois, j'utiliserais un autre circuit plus simple, mais j'avais déjà celui-là. Plus de détails chez [waveshare](https://www.waveshare.com/wiki/ARPI600)
 
 ### SSR NC-430B
