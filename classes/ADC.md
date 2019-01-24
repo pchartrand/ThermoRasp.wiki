@@ -8,4 +8,19 @@ Elle est responsable de communiquer avec le circuit intégré [TLC1543](https://
     def __init__(self, channel):
 
     def read(self):
+        GPIO.output(self.CS, GPIO.LOW)
+        self.cycle()
+        self.cycle()
+        for i in range(14):
+            self.high()
+            if i < 4:
+                self.adress(i)
+            if i < 10:
+                self.data[i] = GPIO.input(self.DATA_OUT)
+            if i == 10:
+                GPIO.output(self.CS, GPIO.HIGH)
+            sleep(self.SLEEPTIME)
+            self.low()
+            sleep(self.SLEEPTIME)
+        return self.convert()
 ```
