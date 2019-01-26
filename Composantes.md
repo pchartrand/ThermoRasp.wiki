@@ -4,7 +4,7 @@
 ![Raspberrypi](Photos/raspberrypi3b.jpg)
 Un serveur linux miniature.
 
-Fournit le serveur http et l'interface [GPIO](https://fr.wikipedia.org/wiki/General_Purpose_Input/Output). Requiert une alimentation USB et une connection ethernet. (un clavier, une souris et un moniteur sont requis pour la configuration initiale, mais pas pour l'opération).
+Fournit le serveur http, l'interface [GPIO](https://fr.wikipedia.org/wiki/General_Purpose_Input/Output), et [I2C](https://en.wikipedia.org/wiki/I%C2%B2C). Requiert une alimentation USB et une connection ethernet. (un clavier, une souris et un moniteur sont requis pour la configuration initiale, mais pas pour l'opération).
 
 ### ADS1015
 ![ADS1015](Photos/ads1015.jpeg)
