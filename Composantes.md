@@ -18,7 +18,7 @@ Permet de contrôler la fournaise. Ce modèle de relais ne requiert que trois vo
 ![Composantes a souder](Photos/composantes.jpg)
 Le petit machin à gauche est une résistance de protection pour le relais. Il limite le courant de sortie du raspberrypi.
 
-L'autre petit machin bleu à droite est une [résistance à coefficient de température négatif](https://fr.wikipedia.org/wiki/Thermistance#CTN). Sert de thermomètre.
+L'autre petit machin bleu plus à droite est une [résistance à coefficient de température négatif](https://fr.wikipedia.org/wiki/Thermistance#CTN). Sert de thermomètre.
 Utilisé avec une résistance dans un circuit de [diviseur de tension](https://fr.wikipedia.org/wiki/Diviseur_de_tension). 
 
 
