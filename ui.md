@@ -8,5 +8,6 @@ J'ai choisi de faire une interface VVMM avec [Vue.js](https://vuejs.org). Trois 
 
 ![automatique](mode-automatique.png)
 
-
 ![manuel](mode-manuel.png)
+
+La communication entre le composant et le serveur se fait en _REST_ via la librairie [axios](https://github.com/axios/axios).
