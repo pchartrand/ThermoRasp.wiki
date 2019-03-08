@@ -8,6 +8,7 @@ L'application flask instancie notre contrôleur et associe des routes à ses mé
 @app.route('/target', methods=['PUT'])
 @app.route('/heating', methods=['GET'])
 @app.route('/heating', methods=['POST'])
+@app.route('/store', methods=['POST'])
 @app.route('/temperature', methods=['GET'])
 @app.route('/automatic', methods=['GET'])
 @app.route('/automatic', methods=['POST'])
