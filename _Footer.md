@@ -7,6 +7,7 @@
 [Convertisseur](ADC)
 [Conversion](ntc)
 [Horaire](horaire)
+[Historique](historique)
 [Contrôleur](controleur)
 [Application](application)
 [Scripts](scripts)
