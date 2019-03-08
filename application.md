@@ -27,6 +27,6 @@ Les autres URL sont pour l'interface REST et retournent du JSON, par exemple pou
 "heating": false
 }
 ```
-Notez que `/target` accepte un **PUT**, et que `/heating`, `/manual` et `/automatic` acceptent un **POST**.
-C'est ainsi que l'on peut changer la température cible, qu'on peut dire au thermostat de démarrer ou d'arrêter le chauffage si nécessaire, et qu'on peut changer le mode de fonctionnement entre manuel et automatique.
+Notez que `/target` accepte un **PUT**, et que `/heating`, `/store`, `/manual` et `/automatic` acceptent un **POST**.
+C'est ainsi que l'on peut changer la température cible, qu'on peut dire au thermostat de démarrer ou d'arrêter le chauffage si nécessaire, qu'on peut changer le mode de fonctionnement entre manuel et automatique, et qu'on peut mémoriser les températures mesurées dans la semaine.
  
