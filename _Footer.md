@@ -11,4 +11,5 @@
 [Application](application)
 [Scripts](scripts)
 [IHM](ui)
+[Tests](tests)
 [A faire](a-faire)
