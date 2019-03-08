@@ -6,4 +6,4 @@ Flask gère la communication avec le contrôleur via des appels REST, et fait un
 
 Le thermostat et sa logique sont représentés par une classe, qui elle-même fait appel à des classes spécialisées. La communication avec les éléments physiques se fait via l'interface GPIO ou I2C. L'horaire est sauvegardé dans un fichier YAML.
 
-![Components Diagram](Components2.png)
+![Components Diagram](Components.png)
